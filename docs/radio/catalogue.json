@@ -1,0 +1,581 @@
+{
+  "schema_version": "1",
+  "package_version": "0.1",
+  "recorded_on": "2026-12-16",
+  "status": "approved_creative_framework_documentation_only",
+  "source_repository_commit": "200648be3d922b14f0c22f974986e20cf5a5c70e",
+  "generation_authorized": false,
+  "runtime_radio_implemented_by_this_package": false,
+  "counting_rule": "Characters include LF and section labels with no terminal LF; words are whitespace-delimited spoken text, excluding editorial labels. Counts are not provider price quotes.",
+  "stations": [
+    {
+      "station_id": "low_water_radio",
+      "name": "Low Water Radio",
+      "artist_ids": [
+        "velvet_lunch",
+        "curbside_static",
+        "damp_circuit"
+      ],
+      "first_wave_slots": 10,
+      "card_file": "stations.md"
+    },
+    {
+      "station_id": "loose_wire_fm",
+      "name": "Loose Wire FM",
+      "artist_ids": [
+        "spare_teeth",
+        "municipal_leisure",
+        "the_breakroom_five"
+      ],
+      "first_wave_slots": 10,
+      "card_file": "stations.md"
+    },
+    {
+      "station_id": "last_stop_radio",
+      "name": "Last Stop Radio",
+      "artist_ids": [
+        "the_passenger_seat",
+        "porch_warranty",
+        "the_unclaimed_choir"
+      ],
+      "first_wave_slots": 10,
+      "card_file": "stations.md"
+    }
+  ],
+  "artists": [
+    {
+      "artist_id": "velvet_lunch",
+      "name": "Velvet Lunch",
+      "home_station_id": "low_water_radio",
+      "first_wave_slots": 4,
+      "music_family": "garage soul / crooked lounge-funk",
+      "creative_status": "approved_radio_fiction",
+      "canon_integration_status": "reviewable_pending_broader_context",
+      "card_file": "artists.md"
+    },
+    {
+      "artist_id": "curbside_static",
+      "name": "Curbside Static",
+      "home_station_id": "low_water_radio",
+      "first_wave_slots": 3,
+      "music_family": "bouncy boom-bap rap",
+      "creative_status": "approved_radio_fiction",
+      "canon_integration_status": "reviewable_pending_broader_context",
+      "card_file": "artists.md"
+    },
+    {
+      "artist_id": "damp_circuit",
+      "name": "Damp Circuit",
+      "home_station_id": "low_water_radio",
+      "first_wave_slots": 3,
+      "music_family": "dub / reggae-pop",
+      "creative_status": "approved_radio_fiction",
+      "canon_integration_status": "reviewable_pending_broader_context",
+      "card_file": "artists.md"
+    },
+    {
+      "artist_id": "spare_teeth",
+      "name": "Spare Teeth",
+      "home_station_id": "loose_wire_fm",
+      "first_wave_slots": 4,
+      "music_family": "angular garage-punk",
+      "creative_status": "approved_radio_fiction",
+      "canon_integration_status": "reviewable_pending_broader_context",
+      "card_file": "artists.md"
+    },
+    {
+      "artist_id": "municipal_leisure",
+      "name": "Municipal Leisure",
+      "home_station_id": "loose_wire_fm",
+      "first_wave_slots": 3,
+      "music_family": "garage rock",
+      "creative_status": "approved_radio_fiction",
+      "canon_integration_status": "reviewable_pending_broader_context",
+      "card_file": "artists.md"
+    },
+    {
+      "artist_id": "the_breakroom_five",
+      "name": "The Breakroom Five",
+      "home_station_id": "loose_wire_fm",
+      "first_wave_slots": 3,
+      "music_family": "sweaty funk",
+      "creative_status": "approved_radio_fiction",
+      "canon_integration_status": "reviewable_pending_broader_context",
+      "card_file": "artists.md"
+    },
+    {
+      "artist_id": "the_passenger_seat",
+      "name": "The Passenger Seat",
+      "home_station_id": "last_stop_radio",
+      "first_wave_slots": 4,
+      "music_family": "dirty country / honky-tonk",
+      "creative_status": "approved_radio_fiction",
+      "canon_integration_status": "reviewable_pending_broader_context",
+      "card_file": "artists.md"
+    },
+    {
+      "artist_id": "porch_warranty",
+      "name": "Porch Warranty",
+      "home_station_id": "last_stop_radio",
+      "first_wave_slots": 3,
+      "music_family": "bluegrass",
+      "creative_status": "approved_radio_fiction",
+      "canon_integration_status": "reviewable_pending_broader_context",
+      "card_file": "artists.md"
+    },
+    {
+      "artist_id": "the_unclaimed_choir",
+      "name": "The Unclaimed Choir",
+      "home_station_id": "last_stop_radio",
+      "first_wave_slots": 3,
+      "music_family": "junk gospel",
+      "creative_status": "approved_radio_fiction",
+      "canon_integration_status": "reviewable_pending_broader_context",
+      "card_file": "artists.md"
+    }
+  ],
+  "songs": [
+    {
+      "song_id": "approximately_tuesday",
+      "title": "approximately tuesday",
+      "artist_id": "velvet_lunch",
+      "primary_station_id": "low_water_radio",
+      "additional_station_ids": [],
+      "album_ids": [],
+      "packet_file": "songs/approximately-tuesday.md",
+      "lyrics_characters_lf_no_final_newline": 971,
+      "lyrics_sha256": "bc8bfa7679560a149e58c12751b19ec19a7d4bb81074acf7340917056353f545",
+      "provided_style_characters": null,
+      "provided_style_sha256": null,
+      "submitted_provider_fields_verified": false,
+      "audible_word_accuracy": "not_verified_in_this_documentation_pass",
+      "selected_reference_take": 1,
+      "selection_status": "selected",
+      "listening_feedback": "Voice, groove and chorus received the strongest enthusiastic response so far.",
+      "selected_production_record_id": "audition_approximately_tuesday_take_1",
+      "release_recording_id": null,
+      "gameplay_clue_status": "no_new_gameplay_claim_approved_by_this_record"
+    },
+    {
+      "song_id": "three_coats_no_weather",
+      "title": "three coats, no weather",
+      "artist_id": "spare_teeth",
+      "primary_station_id": "loose_wire_fm",
+      "additional_station_ids": [],
+      "album_ids": [],
+      "packet_file": "songs/three-coats-no-weather.md",
+      "lyrics_characters_lf_no_final_newline": 1504,
+      "lyrics_sha256": "ab5d4d4f63025fd36ad14388862fce3c54d101e0d086ca8554b9cbc3dd73a7cf",
+      "provided_style_characters": null,
+      "provided_style_sha256": null,
+      "submitted_provider_fields_verified": false,
+      "audible_word_accuracy": "not_verified_in_this_documentation_pass",
+      "selected_reference_take": 2,
+      "selection_status": "selected",
+      "listening_feedback": "Take 2 preferred; a less intense response than approximately tuesday.",
+      "selected_production_record_id": "audition_three_coats_no_weather_take_2",
+      "release_recording_id": null,
+      "gameplay_clue_status": "no_new_gameplay_claim_approved_by_this_record"
+    },
+    {
+      "song_id": "the_pigeon_owns_my_shoes",
+      "title": "the pigeon owns my shoes",
+      "artist_id": "damp_circuit",
+      "primary_station_id": "low_water_radio",
+      "additional_station_ids": [],
+      "album_ids": [],
+      "packet_file": "songs/the-pigeon-owns-my-shoes.md",
+      "lyrics_characters_lf_no_final_newline": 1442,
+      "lyrics_sha256": "1e3a9d94c1936bafce4cffb382499a84b990fca6cee7f227ea85c240b6d70e02",
+      "provided_style_characters": 800,
+      "provided_style_sha256": "5d8bbc0b81ebfd087ab2a81869c100655f2ce84d2d7464d3dc9c7bd9f2532f0a",
+      "submitted_provider_fields_verified": false,
+      "audible_word_accuracy": "not_verified_in_this_documentation_pass",
+      "selected_reference_take": 1,
+      "selection_status": "selected",
+      "listening_feedback": "Take 1 selected from the two versions.",
+      "selected_production_record_id": "audition_the_pigeon_owns_my_shoes_take_1",
+      "release_recording_id": null,
+      "gameplay_clue_status": "no_new_gameplay_claim_approved_by_this_record"
+    },
+    {
+      "song_id": "hot_pocket_behind_the_glass",
+      "title": "hot pocket behind the glass",
+      "artist_id": "velvet_lunch",
+      "primary_station_id": "low_water_radio",
+      "additional_station_ids": [],
+      "album_ids": [],
+      "packet_file": "songs/hot-pocket-behind-the-glass.md",
+      "lyrics_characters_lf_no_final_newline": 1363,
+      "lyrics_sha256": "05c07f1d99f0a606ab15dd49aa8e8d84dc78ad00d7225a08c530a9c0b85b18ee",
+      "provided_style_characters": 781,
+      "provided_style_sha256": "846d9b308210ba0168a1b8f5b456612633e328a20c4fb6f600666f7141c0d711",
+      "submitted_provider_fields_verified": false,
+      "audible_word_accuracy": "not_verified_in_this_documentation_pass",
+      "selected_reference_take": 2,
+      "selection_status": "selected",
+      "listening_feedback": "Take 2 selected from the two versions.",
+      "selected_production_record_id": "audition_hot_pocket_behind_the_glass_take_2",
+      "release_recording_id": null,
+      "gameplay_clue_status": "no_new_gameplay_claim_approved_by_this_record"
+    },
+    {
+      "song_id": "your_aunt_owes_my_dog_money",
+      "title": "your aunt owes my dog money",
+      "artist_id": "curbside_static",
+      "primary_station_id": "low_water_radio",
+      "additional_station_ids": [],
+      "album_ids": [],
+      "packet_file": "songs/your-aunt-owes-my-dog-money.md",
+      "lyrics_characters_lf_no_final_newline": 2496,
+      "lyrics_sha256": "26ed93eff6c83e3aab1358c09c3767822b7a8caf530d5f35b1f0c24cfb94861a",
+      "provided_style_characters": 786,
+      "provided_style_sha256": "926a52de578cf808232048c414036f96b3d5b120c21e42ed3b0d9bfd430f613b",
+      "submitted_provider_fields_verified": false,
+      "audible_word_accuracy": "not_verified_in_this_documentation_pass",
+      "selected_reference_take": 2,
+      "selection_status": "selected",
+      "listening_feedback": "Take 2 selected from the two versions.",
+      "selected_production_record_id": "audition_your_aunt_owes_my_dog_money_take_2",
+      "release_recording_id": null,
+      "gameplay_clue_status": "no_new_gameplay_claim_approved_by_this_record"
+    },
+    {
+      "song_id": "i_married_the_vending_machine",
+      "title": "i married the vending machine",
+      "artist_id": "the_passenger_seat",
+      "primary_station_id": "last_stop_radio",
+      "additional_station_ids": [],
+      "album_ids": [],
+      "packet_file": "songs/i-married-the-vending-machine.md",
+      "lyrics_characters_lf_no_final_newline": 1278,
+      "lyrics_sha256": "f2f1ad15ee4d5f4717d01310058868f0e2c618a354326fe547597c9698595dbb",
+      "provided_style_characters": 828,
+      "provided_style_sha256": "f6bbc62f7621b9bb8082a1554b8b8f1b4780b5952503ae743f496f3d7ae88e06",
+      "submitted_provider_fields_verified": false,
+      "audible_word_accuracy": "not_verified_in_this_documentation_pass",
+      "selected_reference_take": 2,
+      "selection_status": "tentative",
+      "listening_feedback": "Operator said he was thinking Take 2; retained as a tentative working preference.",
+      "selected_production_record_id": "audition_i_married_the_vending_machine_take_2",
+      "release_recording_id": null,
+      "gameplay_clue_status": "no_new_gameplay_claim_approved_by_this_record"
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "slot_velvet_lunch_01",
+      "station_id": "low_water_radio",
+      "artist_id": "velvet_lunch",
+      "song_id": "approximately_tuesday",
+      "status": "audition_reference_selected"
+    },
+    {
+      "slot_id": "slot_velvet_lunch_02",
+      "station_id": "low_water_radio",
+      "artist_id": "velvet_lunch",
+      "song_id": "hot_pocket_behind_the_glass",
+      "status": "audition_reference_selected"
+    },
+    {
+      "slot_id": "slot_velvet_lunch_03",
+      "station_id": "low_water_radio",
+      "artist_id": "velvet_lunch",
+      "song_id": null,
+      "status": "open"
+    },
+    {
+      "slot_id": "slot_velvet_lunch_04",
+      "station_id": "low_water_radio",
+      "artist_id": "velvet_lunch",
+      "song_id": null,
+      "status": "open"
+    },
+    {
+      "slot_id": "slot_curbside_static_01",
+      "station_id": "low_water_radio",
+      "artist_id": "curbside_static",
+      "song_id": "your_aunt_owes_my_dog_money",
+      "status": "audition_reference_selected"
+    },
+    {
+      "slot_id": "slot_curbside_static_02",
+      "station_id": "low_water_radio",
+      "artist_id": "curbside_static",
+      "song_id": null,
+      "status": "open"
+    },
+    {
+      "slot_id": "slot_curbside_static_03",
+      "station_id": "low_water_radio",
+      "artist_id": "curbside_static",
+      "song_id": null,
+      "status": "open"
+    },
+    {
+      "slot_id": "slot_damp_circuit_01",
+      "station_id": "low_water_radio",
+      "artist_id": "damp_circuit",
+      "song_id": "the_pigeon_owns_my_shoes",
+      "status": "audition_reference_selected"
+    },
+    {
+      "slot_id": "slot_damp_circuit_02",
+      "station_id": "low_water_radio",
+      "artist_id": "damp_circuit",
+      "song_id": null,
+      "status": "open"
+    },
+    {
+      "slot_id": "slot_damp_circuit_03",
+      "station_id": "low_water_radio",
+      "artist_id": "damp_circuit",
+      "song_id": null,
+      "status": "open"
+    },
+    {
+      "slot_id": "slot_spare_teeth_01",
+      "station_id": "loose_wire_fm",
+      "artist_id": "spare_teeth",
+      "song_id": "three_coats_no_weather",
+      "status": "audition_reference_selected"
+    },
+    {
+      "slot_id": "slot_spare_teeth_02",
+      "station_id": "loose_wire_fm",
+      "artist_id": "spare_teeth",
+      "song_id": null,
+      "status": "open"
+    },
+    {
+      "slot_id": "slot_spare_teeth_03",
+      "station_id": "loose_wire_fm",
+      "artist_id": "spare_teeth",
+      "song_id": null,
+      "status": "open"
+    },
+    {
+      "slot_id": "slot_spare_teeth_04",
+      "station_id": "loose_wire_fm",
+      "artist_id": "spare_teeth",
+      "song_id": null,
+      "status": "open"
+    },
+    {
+      "slot_id": "slot_municipal_leisure_01",
+      "station_id": "loose_wire_fm",
+      "artist_id": "municipal_leisure",
+      "song_id": null,
+      "status": "open"
+    },
+    {
+      "slot_id": "slot_municipal_leisure_02",
+      "station_id": "loose_wire_fm",
+      "artist_id": "municipal_leisure",
+      "song_id": null,
+      "status": "open"
+    },
+    {
+      "slot_id": "slot_municipal_leisure_03",
+      "station_id": "loose_wire_fm",
+      "artist_id": "municipal_leisure",
+      "song_id": null,
+      "status": "open"
+    },
+    {
+      "slot_id": "slot_the_breakroom_five_01",
+      "station_id": "loose_wire_fm",
+      "artist_id": "the_breakroom_five",
+      "song_id": null,
+      "status": "open"
+    },
+    {
+      "slot_id": "slot_the_breakroom_five_02",
+      "station_id": "loose_wire_fm",
+      "artist_id": "the_breakroom_five",
+      "song_id": null,
+      "status": "open"
+    },
+    {
+      "slot_id": "slot_the_breakroom_five_03",
+      "station_id": "loose_wire_fm",
+      "artist_id": "the_breakroom_five",
+      "song_id": null,
+      "status": "open"
+    },
+    {
+      "slot_id": "slot_the_passenger_seat_01",
+      "station_id": "last_stop_radio",
+      "artist_id": "the_passenger_seat",
+      "song_id": "i_married_the_vending_machine",
+      "status": "audition_reference_tentative"
+    },
+    {
+      "slot_id": "slot_the_passenger_seat_02",
+      "station_id": "last_stop_radio",
+      "artist_id": "the_passenger_seat",
+      "song_id": null,
+      "status": "open"
+    },
+    {
+      "slot_id": "slot_the_passenger_seat_03",
+      "station_id": "last_stop_radio",
+      "artist_id": "the_passenger_seat",
+      "song_id": null,
+      "status": "open"
+    },
+    {
+      "slot_id": "slot_the_passenger_seat_04",
+      "station_id": "last_stop_radio",
+      "artist_id": "the_passenger_seat",
+      "song_id": null,
+      "status": "open"
+    },
+    {
+      "slot_id": "slot_porch_warranty_01",
+      "station_id": "last_stop_radio",
+      "artist_id": "porch_warranty",
+      "song_id": null,
+      "status": "open"
+    },
+    {
+      "slot_id": "slot_porch_warranty_02",
+      "station_id": "last_stop_radio",
+      "artist_id": "porch_warranty",
+      "song_id": null,
+      "status": "open"
+    },
+    {
+      "slot_id": "slot_porch_warranty_03",
+      "station_id": "last_stop_radio",
+      "artist_id": "porch_warranty",
+      "song_id": null,
+      "status": "open"
+    },
+    {
+      "slot_id": "slot_the_unclaimed_choir_01",
+      "station_id": "last_stop_radio",
+      "artist_id": "the_unclaimed_choir",
+      "song_id": null,
+      "status": "open"
+    },
+    {
+      "slot_id": "slot_the_unclaimed_choir_02",
+      "station_id": "last_stop_radio",
+      "artist_id": "the_unclaimed_choir",
+      "song_id": null,
+      "status": "open"
+    },
+    {
+      "slot_id": "slot_the_unclaimed_choir_03",
+      "station_id": "last_stop_radio",
+      "artist_id": "the_unclaimed_choir",
+      "song_id": null,
+      "status": "open"
+    }
+  ],
+  "shows": [
+    {
+      "show_id": "one_thing_at_a_time",
+      "title": "One Thing at a Time",
+      "station_id": "low_water_radio",
+      "status": "pilot_script_approved",
+      "host_character_ids": [
+        "len"
+      ],
+      "script_ids": [
+        "the_spare_stair"
+      ]
+    },
+    {
+      "show_id": "freestyle_friday",
+      "title": "Freestyle Friday",
+      "station_id": "low_water_radio",
+      "status": "programming_concept",
+      "host_character_ids": [],
+      "script_ids": [],
+      "weekday_scheduling_implemented": false
+    }
+  ],
+  "characters": [
+    {
+      "character_id": "len",
+      "role": "host",
+      "show_id": "one_thing_at_a_time",
+      "final_voice_id": null,
+      "voice_cast_status": "recast_requested",
+      "world_npc_id": null
+    },
+    {
+      "character_id": "jo",
+      "role": "caller",
+      "show_id": "one_thing_at_a_time",
+      "final_voice_id": null,
+      "voice_cast_status": "recast_requested",
+      "world_npc_id": null
+    }
+  ],
+  "scripts": [
+    {
+      "script_id": "the_spare_stair",
+      "title": "the spare stair",
+      "show_id": "one_thing_at_a_time",
+      "clean_master_file": "scripts/the-spare-stair.md",
+      "spoken_words": 314,
+      "turn_count": 33,
+      "speaker_counts": {
+        "len": 17,
+        "jo": 16
+      },
+      "clean_characters_summed_per_turn": 1690,
+      "audition_turn_ids": [
+        "SS-015",
+        "SS-016",
+        "SS-017",
+        "SS-018",
+        "SS-019",
+        "SS-020"
+      ],
+      "full_performance_accepted": false,
+      "husband_speaks": false
+    }
+  ],
+  "unassigned_material": [
+    {
+      "material_id": "copper_sings_in_b_flat",
+      "title": "copper sings in b flat",
+      "state": "complete_packet_reported_but_not_available_here",
+      "artist_id": null,
+      "packet_file": null
+    },
+    {
+      "material_id": "somebody_put_soup_in_the_ceiling_fan",
+      "title": "somebody put soup in the ceiling fan",
+      "state": "standalone_idea",
+      "artist_id": null,
+      "packet_file": null
+    }
+  ],
+  "expansion_scenarios": [
+    {
+      "music_families": 9,
+      "songs_per_family": 10,
+      "song_total": 90,
+      "production_authorized": false
+    },
+    {
+      "music_families": 9,
+      "songs_per_family": 15,
+      "song_total": 135,
+      "production_authorized": false
+    }
+  ],
+  "open_decisions": [
+    "Reconcile approved radio fiction with wider game canon.",
+    "Recover original Suno IDs, models, durations and private playback locations.",
+    "Select final Len and Jo voices after an authorized comparison.",
+    "Cast Loose Wire FM and Last Stop Radio hosts.",
+    "Choose recorded-audio integration, captions and scheduling in a future SPEC.",
+    "Verify release rights for each intended distributed recording."
+  ]
+}

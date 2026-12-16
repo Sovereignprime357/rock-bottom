@@ -736,3 +736,22 @@ When you ship a task:
 2. Follow the existing format: title / status / spec (with sub-bullets for behavior and invariants) / estimated effort
 3. Be specific. "Add more juice" is not a task. "Add 200ms screen shake on hit (cap 4px translate, ease-out)" is a task.
 4. If the task touches an invariant in SPEC.md, call it out explicitly.
+
+
+---
+
+## Radio content foundation — DOCUMENTED / DRAFT PR REVIEW (December 16, 2026)
+
+Branch: `docs/radio-bible-v0-1`. Contract: [SPEC-radio-content.md](SPEC-radio-content.md). Entry point: [docs/radio/README.md](docs/radio/README.md). This is a content package, not a runtime release.
+
+- [x] Record the approved three stations, nine artist identities/biographies and thirty first-wave slots.
+- [x] Preserve six exact song packets and selected auditions, including the tentative country Take 2. Four supplied style counts verified; first two actual submitted style fields remain unknown.
+- [x] Preserve the complete 314-word / 33-turn stair call and the separate six-turn audition record, cast directions, voice IDs and known historical costs.
+- [x] Add a stable-ID catalogue, production ledger, rights/evidence boundaries and the broader-context handoff.
+- [x] Reconcile existing coats/Pete/pigeon/copper lore and identify the synthetic-only sound rule, existing office-radio behaviour and unimplemented weekday scheduling as integration topics.
+- [ ] Broader-context thread reviews the draft PR against any additional lore and imports missing song IDs/packets.
+- [ ] Final Len/Jo casting, complete pilot production and each new music batch need separate authorization and current cost/account checks.
+- [ ] Release recordings need exact-asset clearance evidence; Free auditions remain references.
+- [ ] Runtime radio, captions, scheduling, interruption/resume and asset delivery need their own SPEC and implementation task.
+
+The documentation task also corrected the README's stale v23 current-build heading to the already-shipped v24, preserving the v23 history. No source or gate code was changed. Validation is recorded in [docs/radio/validation.md](docs/radio/validation.md).

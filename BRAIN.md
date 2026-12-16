@@ -2492,3 +2492,32 @@ Modified: `src/main.js`, `src/core/audio_save.js`, `src/systems/combat.js`, `src
 
 ### NEXT
 Operator launches token, pastes mint in `src/config/token.js`. Deploys. Hall of Shame populates as players play.
+
+
+---
+
+## Radio content foundation v0.1 (2026-12-16)
+
+### WHAT / WHY
+
+The operator approved the radio framework built across the collaboration threads and authorized creating it in GitHub. Added `SPEC-radio-content.md` and `docs/radio/`: three stations, nine artist cards, thirty song slots, six exact song packets, the full 314-word stair call, casting notes, historical production ledger, canon reconciliation and a concrete handoff. The package gives future writing a stable artist identity and keeps accepted auditions recoverable without inventing metadata.
+
+### DECISIONS
+
+Low Water Radio carries Velvet Lunch, Curbside Static and Damp Circuit; Loose Wire FM carries Spare Teeth, Municipal Leisure and The Breakroom Five; Last Stop Radio carries The Passenger Seat, Porch Warranty and The Unclaimed Choir. Each station has ten first-wave slots. Six contain audition references; the country Take 2 preference remains tentative. Twenty-four slots remain unfilled in this catalogue and can use existing unproduced packets.
+
+The full stair story remains intact. SS-015–SS-020 was an excerpt, not a broken standalone script. The operator liked the individually heard speech's clarity and wants more rasp/character, with Australian options welcome. Current voices are reference casting, not accepted final voices. Assembled timing and the full skit have not been accepted. No audio was generated, retrieved or downloaded, and no credits or purchases were used in this documentation task.
+
+### RECONCILIATION
+
+Read AGENTS and the complete VIBE, checked relevant SPEC/backlog/session records and source. Tony's coats, Pete's hot pocket/glass/weighing line and the pigeon's bread/copper material have source support. Recorded radio conflicts with the current synthetic-only audio contract, which needs a future runtime amendment. The existing office radio gates campaign/work orders; no music plan replaces it. Freestyle Friday is a programme proposal, with no weekday schedule introduced. Artist biographies add no world NPCs or mapped venues. Decision register: `OD-RADIO-CONTENT-01`.
+
+### TRIED / VERIFIED
+
+The initial unmodified checkout's runner passed corpus/docs checks then failed version-gate: title/subtitle v24, README v23. Corrected only the README's current-build description from the existing shipped v24 SPEC, retaining the v23 history. The full 21-gate runner then passed. Final staged validation, exact character counts, catalogue relationships, link checks and scope checks are recorded in `docs/radio/validation.md`. No gates were weakened and the frozen reference/source stayed unchanged.
+
+The four supplied style fields count 800/781/786/828 ASCII characters. Country lyrics count 1,278 under LF/no-final-newline rules. The complete speech master has 33 turns / 314 spoken words; the excerpt is 281 clean / 317 tagged characters. Historical ElevenLabs outputs and the 337-credit complete operation are preserved as past evidence, not a new quote. No live account balance or signed playback/authentication link is published.
+
+### NEXT
+
+Review the draft PR on `docs/radio-bible-v0-1` in the broader-context thread. Import missing original Suno IDs/models/durations and unproduced lyric packets. Prepare an explicitly authorized Len/Jo cast comparison before the full pilot. Keep writing, production approval, listening acceptance and release clearance separate. Runtime integration needs its own SPEC for recorded audio, captions, scheduling, transitions and interrupted shows.
