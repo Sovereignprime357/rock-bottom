@@ -18,6 +18,14 @@ Find cash. Score rocks. Smoke at the block. Climb ranks. Strip copper from the a
 
 ## Current shipped build
 
+**v24 — price ticker and Hall of Shame.** The modular entry point and the shipped
+[v24 specification](SPEC-price-ticker-hall-of-shame.md) add the optional token price
+display and a local Hall of Shame. See [DELEGATION.md](DELEGATION.md) for the shipped
+scope. This heading was reconciled with the existing title/subtitle on 2026-12-16;
+the radio documentation does not change the runtime version.
+
+### Previous build: v23
+
 **v23 — the grime & cinema pass.** The third agentic seat consumed the graphics delegation's reserved
 phases and shipped them as one wave on top of Phase 1 lighting. **The tenebrist palette regrade**
 (4.3) re-ranked 49 character palettes through one documented S-curve — shadows crushed toward mauve,
@@ -88,6 +96,8 @@ node --no-warnings --experimental-vm-modules tools/phase1-lighting-gate.mjs
 | `AGENTS.md` | Operating constraints for the agent. Hard rules vs soft rules. |
 | `DELEGATION.md` | Prioritized backlog. What ships next. |
 | `BRAIN.md` | Append-only session log. What was changed, why, what was tried, what's next. |
+| `SPEC-radio-content.md` | Approved radio content foundation; recorded-audio runtime integration remains future work. |
+| `docs/radio/README.md` | Three stations, nine artist biographies, thirty song slots, exact packets, speech pilot and production handoff. |
 
 ## A fresh agent's read order
 

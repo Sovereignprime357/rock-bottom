@@ -540,3 +540,20 @@ bounded visual wave a red-tested contract.
 **Preserved:** Canvas 2D, pixelated world rendering, eight-entry palettes, sprite-gate's 94/377
 snapshot and 14 destinations, gameplay geometry/state/random order, frozen v19, and the Phase 2/3
 operator boundary.
+
+
+---
+
+## OD-RADIO-CONTENT-01 — approved radio bible and reviewable repository handoff
+
+**Status:** operator-approved creative scope and documentation action, 2026-12-16. This is not a runtime audio amendment or an audio-generation budget.
+
+**Decision and source:** The operator accepted the proposed station/artist framework as fitting the game's lore, then explicitly invited this chat to create it and push it to GitHub if access was available. Access to `Sovereignprime357/rock-bottom` was verified. The delivery is a separate branch and draft PR, allowing the broader-context thread to reconcile the approved radio fiction with the full game.
+
+**Executed:** A three-station / nine-artist / thirty-slot first wave; artist biographies and station cards; six preserved lyric packets and audition selections; the full stair script and six-turn speech test record; stable IDs, production provenance, integration notes and handoff. Existing generated outputs are referenced only; no audio operation or purchase is performed.
+
+**Boundary:** Approved artist fiction is not a world-NPC spawn, map location or gameplay rule. Free audition choices are not commercial clearance. Recorded broadcasts need a later explicit amendment to the current synthetic-only audio contract, preserving office-radio campaign/work-order functions and the existing audio readiness/mute authority. A new generation or paid plan needs a separate instruction.
+
+**Small documentation correction:** The baseline gate runner found title/subtitle v24 but README v23. The README now describes the existing v24 scope from its shipped SPEC and preserves the previous v23 description. No game version, source, invariant or gate was changed to obtain that agreement.
+
+**Review:** [SPEC-radio-content.md](SPEC-radio-content.md), [radio entry point](docs/radio/README.md), [validation](docs/radio/validation.md).

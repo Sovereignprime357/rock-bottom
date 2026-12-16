@@ -2319,3 +2319,12 @@ Implements `SPEC-price-ticker-hall-of-shame.md`. Pure client-side read (pump.fun
 ### 6. Files
 - New: `src/config/token.js`, `src/systems/hall_of_shame.js`, `src/ui/hall_of_shame.js`, `SPEC-price-ticker-hall-of-shame.md`
 - Modified: `src/main.js`, `src/core/audio_save.js`, `src/systems/combat.js`, `src/systems/concessions.js`, `src/core/update.js`, `src/ui/hud.js`, `index.html`, `src/input/keyboard.js`, `src/input/mobile.js`, `src/dialogue/neighborhood_a.js`, `src/dialogue/neighborhood_b.js`, `src/data/npc_spawns.js`, `DELEGATION.md`
+
+
+---
+
+## Radio content foundation v0.1 (2026-12-16) — documentation only
+
+The operator approved a three-station / nine-artist / thirty-song first-wave radio foundation and authorized its documentation and GitHub handoff. The content contract is [SPEC-radio-content.md](SPEC-radio-content.md); the working bible is [docs/radio/README.md](docs/radio/README.md). Existing lyrics, audition preferences and the full spoken pilot are preserved there with separate creative, production and release states. Decision record: `OD-RADIO-CONTENT-01` in REFACTOR-FINDINGS.md.
+
+This is an approved content plan, not a shipped playback system. Recorded songs and speech require a future explicit amendment to VIBE's synthesized-only sound rule and this document's Outputs section before runtime integration. The current office-radio campaign/work-order behaviour, `audio.ready`/`audio.muted` authority, first-interaction initialization, save contract and gameplay invariants remain the integration baseline. No audio, provider API, new NPC or weekday scheduler is added by this package.
